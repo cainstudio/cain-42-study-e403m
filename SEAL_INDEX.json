@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e403m-governed-memory-rsi-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e403m-governed-memory-rsi-2026-11-27/",
+   "decision_id": "fd_f7860b913eb94aaf8ee65168",
+   "ip_flagged": 0,
+   "merkle_root": "7924dc72d6e0bfc94d67abe739f3699353b668eca801dde2f2be3aec582a0282",
+   "seal_label": "OMEGA-000000553",
+   "seal_number": 553,
+   "sealed_at": "2026-11-27T12:30:57Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e403m_offline.py: exit 0 \u00b7 34/34 checks passed"
+  }
+ }
+}
